@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "azion-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "pageSize",
+        "valueType": "text",
+        "labelKey": "plugin.azion-dns.config.pageSize"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.azion-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

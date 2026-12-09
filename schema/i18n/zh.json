@@ -1,0 +1,7 @@
+{
+  "plugin.azion-dns.name": "Azion",
+  "plugin.azion-dns.description": "通过 Azion 完成 ACME DNS-01 验证。",
+  "plugin.azion-dns.access.personalToken": "个人 令牌",
+  "plugin.azion-dns.config.pageSize": "页 大小",
+  "plugin.azion-dns.config.httpTimeout": "HTTP 超时"
+}

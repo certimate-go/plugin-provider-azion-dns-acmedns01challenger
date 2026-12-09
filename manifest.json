@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "azion-dns",
+  "access_provider_type": "azion-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "azion-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.azion-dns.name",
+  "description": "ACME DNS-01 via Azion."
+}

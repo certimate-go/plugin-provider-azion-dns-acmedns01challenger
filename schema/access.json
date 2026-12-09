@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "azion-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "personalToken",
+        "valueType": "secret",
+        "labelKey": "plugin.azion-dns.access.personalToken",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

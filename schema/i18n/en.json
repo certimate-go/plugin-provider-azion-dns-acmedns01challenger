@@ -1,0 +1,7 @@
+{
+  "plugin.azion-dns.name": "Azion",
+  "plugin.azion-dns.description": "ACME DNS-01 via Azion.",
+  "plugin.azion-dns.access.personalToken": "Your Azion personal token",
+  "plugin.azion-dns.config.pageSize": "The page size for the API request",
+  "plugin.azion-dns.config.httpTimeout": "API request timeout in seconds"
+}
